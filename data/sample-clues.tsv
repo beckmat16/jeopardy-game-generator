@@ -1,0 +1,127 @@
+round	clue_value	category	comments	answer	question	air_date
+1	200	PLANETS		It's the closest planet to the sun	Mercury	2025-01-01
+1	200	PLANETS		Its bright rings are easy to spot through a small telescope	Saturn	2025-01-02
+1	200	PLANETS		Rust in its soil gives it the nickname "the Red Planet"	Mars	2025-01-03
+1	200	PLANETS		It's the largest planet in our solar system	Jupiter	2025-01-04
+1	200	PLANETS		Of all the planets, it's the one you are on right now	Earth	2025-01-05
+1	200	PLANETS		Second from the sun, it's the hottest planet of all	Venus	2025-01-06
+1	400	PLANETS		This planet is tipped so far over that it spins on its side	Uranus	2025-01-01
+1	400	PLANETS		Triton is the largest moon of this distant blue planet	Neptune	2025-01-02
+1	600	PLANETS		This giant volcano on Mars is the tallest in the solar system	Olympus Mons	2025-01-03
+1	600	PLANETS		In 2006 this world was reclassified as a dwarf planet	Pluto	2025-01-04
+1	200	KITCHEN TOOLS		Use this wire tool to whip cream or beat eggs by hand	a whisk	2025-01-01
+1	200	KITCHEN TOOLS		Drain your pasta in this bowl full of holes	a colander	2025-01-02
+1	200	KITCHEN TOOLS		Rub a block of cheddar against this to make shreds	a grater	2025-01-03
+1	200	KITCHEN TOOLS		This cylinder flattens dough for a pie crust	a rolling pin	2025-01-04
+1	200	KITCHEN TOOLS		It's the deep, long-handled spoon for serving soup	a ladle	2025-01-05
+1	200	KITCHEN TOOLS		Turn its handle to get at the beans or the soup inside a tin	a can opener	2025-01-06
+1	400	KITCHEN TOOLS		This tool with an adjustable blade cuts very thin, even slices & shares its name with a stringed instrument, give or take a letter	a mandoline	2025-01-01
+1	400	KITCHEN TOOLS		A pestle is the grinding half of a pair with this bowl	a mortar	2025-01-02
+1	600	KITCHEN TOOLS		This heavy lidded pot is named for a European nationality	a Dutch oven	2025-01-03
+1	600	KITCHEN TOOLS		This North African clay pot has a tall, cone-shaped lid	a tagine	2025-01-04
+1	200	DOG BREEDS		This white dog with black spots is a firehouse favorite	a Dalmatian	2025-01-01
+1	200	DOG BREEDS		Its fancy show haircut leaves pompoms on its legs	a poodle	2025-01-02
+1	200	DOG BREEDS		This tiny breed is named for a state in Mexico	a Chihuahua	2025-01-03
+1	200	DOG BREEDS		Its long body & short legs earned it the nickname "wiener dog"	a dachshund	2025-01-04
+1	200	DOG BREEDS		Snoopy is one of these hounds	a beagle	2025-01-05
+1	200	DOG BREEDS		This Siberian breed was born to pull sleds	a husky	2025-01-06
+1	400	DOG BREEDS		Queen Elizabeth II kept many of these short-legged Welsh herders	corgis	2025-01-01
+1	400	DOG BREEDS		This African breed is known for yodeling rather than barking	the basenji	2025-01-02
+1	600	DOG BREEDS		The white cords of this Hungarian sheepdog look like a mop	the Komondor	2025-01-03
+1	600	DOG BREEDS		This big, web-footed swimmer is named for a Canadian island	the Newfoundland	2025-01-04
+1	200	WORLD CAPITALS		The Eiffel Tower stands in this capital	Paris	2025-01-01
+1	200	WORLD CAPITALS		It's the capital of Japan	Tokyo	2025-01-02
+1	200	WORLD CAPITALS		The Colosseum is a landmark of this capital	Rome	2025-01-03
+1	200	WORLD CAPITALS		Red double-decker buses cross the Thames in this capital	London	2025-01-04
+1	200	WORLD CAPITALS		The pyramids of Giza are just outside this capital	Cairo	2025-01-05
+1	200	WORLD CAPITALS		It's the capital of Spain	Madrid	2025-01-06
+1	400	WORLD CAPITALS		It's the capital of Australia, not Sydney	Canberra	2025-01-01
+1	400	WORLD CAPITALS		This New Zealand capital sits at the bottom of the North Island	Wellington	2025-01-02
+1	600	WORLD CAPITALS		It's the capital of Mongolia	Ulaanbaatar	2025-01-03
+1	600	WORLD CAPITALS		Dutch is the official language in this capital of Suriname	Paramaribo	2025-01-04
+1	200	MUSICAL INSTRUMENTS		A full-size one of these has 88 keys	a piano	2025-01-01
+1	200	MUSICAL INSTRUMENTS		You tuck this small string instrument under your chin	a violin	2025-01-02
+1	200	MUSICAL INSTRUMENTS		This tall instrument is plucked & is often drawn in the hands of angels	a harp	2025-01-03
+1	200	MUSICAL INSTRUMENTS		Blow & draw through this pocket-size instrument, also called a mouth organ	a harmonica	2025-01-04
+1	200	MUSICAL INSTRUMENTS		This brass instrument with 3 valves plays the bugle's calls & much more	a trumpet	2025-01-05
+1	200	MUSICAL INSTRUMENTS		Most of these have 6 strings, though some have 12	a guitar	2025-01-06
+1	400	MUSICAL INSTRUMENTS		Mallets strike the wooden bars of this instrument that starts with X	a xylophone	2025-01-01
+1	400	MUSICAL INSTRUMENTS		This low double-reed woodwind folds back on itself & stands over 4 feet tall	a bassoon	2025-01-02
+1	600	MUSICAL INSTRUMENTS		You play this electronic instrument without touching it	a theremin	2025-01-03
+1	600	MUSICAL INSTRUMENTS		Benjamin Franklin invented this instrument of spinning glass bowls	the armonica	2025-01-04
+1	200	BOARD GAMES		Checkmate ends this game	chess	2025-01-01
+1	200	BOARD GAMES		"King me!" is a cry heard in this game	checkers	2025-01-02
+1	200	BOARD GAMES		In this word game, Q & Z are worth 10 points each	Scrabble	2025-01-03
+1	200	BOARD GAMES		"You sank my" this, the name of the game	Battleship	2025-01-04
+1	200	BOARD GAMES		Pass Go & collect $200 in this game	Monopoly	2025-01-05
+1	200	BOARD GAMES		You go up one & slide down the other in this children's game	Chutes and Ladders	2025-01-06
+1	400	BOARD GAMES		Race your 15 pieces home past narrow triangles called points in this dice game	backgammon	2025-01-01
+1	400	BOARD GAMES		Black & white stones are placed on a 19-by-19 grid in this ancient game	Go	2025-01-02
+1	600	BOARD GAMES		In this game you trade wool, brick, ore, grain & lumber	Catan	2025-01-03
+1	600	BOARD GAMES		Seeds or stones are moved from pit to pit in this family of games popular in Africa	mancala	2025-01-04
+1	200	INSIDE THE BODY		It pumps blood around the body	the heart	2025-01-01
+1	200	INSIDE THE BODY		You breathe with this pair of organs	the lungs	2025-01-02
+1	200	INSIDE THE BODY		Acid in this organ helps break down your lunch	the stomach	2025-01-03
+1	200	INSIDE THE BODY		It's the organ you're using to think of the answer	the brain	2025-01-04
+1	200	INSIDE THE BODY		This pair of bean-shaped organs filters your blood	the kidneys	2025-01-05
+1	200	INSIDE THE BODY		An adult has about 206 of these	bones	2025-01-06
+1	400	INSIDE THE BODY		This organ makes insulin	the pancreas	2025-01-01
+1	400	INSIDE THE BODY		It's the longest bone in the body	the femur	2025-01-02
+1	600	INSIDE THE BODY		This tiny bone in the ear is also called the stirrup	the stapes	2025-01-03
+1	600	INSIDE THE BODY		This small organ stores bile	the gallbladder	2025-01-04
+1	200	FAMOUS FIRSTS		He was the first president of the United States	George Washington	2025-01-01
+1	200	FAMOUS FIRSTS		In 1969 he took the first step on the moon	Neil Armstrong	2025-01-02
+1	200	FAMOUS FIRSTS		It's the first month of the year	January	2025-01-03
+1	200	FAMOUS FIRSTS		It's the first book of the Bible	Genesis	2025-01-04
+1	200	FAMOUS FIRSTS		In 1903 these brothers made the first powered airplane flight	the Wright brothers	2025-01-05
+1	200	FAMOUS FIRSTS		It was the first state to ratify the U.S. Constitution	Delaware	2025-01-06
+1	400	FAMOUS FIRSTS		This pilot was the first woman to cross the Atlantic alone in a plane	Amelia Earhart	2025-01-01
+1	400	FAMOUS FIRSTS		In 1953 Tenzing Norgay & this New Zealander were first to reach the top of Everest	Edmund Hillary	2025-01-02
+1	600	FAMOUS FIRSTS		In 1961 this cosmonaut became the first person in space	Yuri Gagarin	2025-01-03
+1	600	FAMOUS FIRSTS		In 1963 this cosmonaut became the first woman in space	Valentina Tereshkova	2025-01-04
+1	200	SHAPES & NUMBERS		It has 3 sides	a triangle	2025-01-01
+1	200	SHAPES & NUMBERS		A stop sign is in this shape	an octagon	2025-01-02
+1	200	SHAPES & NUMBERS		A dozen is this many	12	2025-01-03
+1	200	SHAPES & NUMBERS		A square with each side 3 inches long has this area in square inches	9	2025-01-04
+1	200	SHAPES & NUMBERS		Washington's headquarters of the Defense Department is named for this shape	a pentagon	2025-01-05
+1	200	SHAPES & NUMBERS		Any number multiplied by this is itself	1	2025-01-06
+1	400	SHAPES & NUMBERS		Each cell of a honeycomb has this many sides	6	2025-01-01
+1	400	SHAPES & NUMBERS		Every prime number except this one is odd	2	2025-01-02
+1	600	SHAPES & NUMBERS		It's a 1 followed by 100 zeros	a googol	2025-01-03
+1	600	SHAPES & NUMBERS		This solid has 20 triangular faces	an icosahedron	2025-01-04
+1	200	TREES		This tree's leaf is on Canada's flag	the maple	2025-01-01
+1	200	TREES		Acorns fall from this tree	the oak	2025-01-02
+1	200	TREES		Coconuts grow on this type of tree	a palm	2025-01-03
+1	200	TREES		This evergreen has needles & drops cones	a pine	2025-01-04
+1	200	TREES		Its drooping branches make this tree look like it's "weeping"	the willow	2025-01-05
+1	200	TREES		Johnny Appleseed was known for planting this fruit tree	the apple	2025-01-06
+1	400	TREES		California's General Sherman is this giant type of tree	a sequoia	2025-01-01
+1	400	TREES		This tree with fan-shaped leaves is often called a living fossil	the ginkgo	2025-01-02
+1	600	TREES		This African tree stores water in its thick trunk & looks planted upside down	the baobab	2025-01-03
+1	600	TREES		Model airplanes are often made from the very light wood of this tree	balsa	2025-01-04
+1	200	CHILDREN'S BOOKS		In this book, a spider saves a pig named Wilbur	Charlotte's Web	2025-01-01
+1	200	CHILDREN'S BOOKS		He turns up on a rainy day in a tall striped hat	the Cat in the Hat	2025-01-02
+1	200	CHILDREN'S BOOKS		This hungry insect eats through an apple, 2 pears & 3 plums	the Very Hungry Caterpillar	2025-01-03
+1	200	CHILDREN'S BOOKS		This honey-loving bear is friends with Piglet & Eeyore	Winnie-the-Pooh	2025-01-04
+1	200	CHILDREN'S BOOKS		This naughty rabbit loses his blue jacket in Mr. McGregor's garden	Peter Rabbit	2025-01-05
+1	200	CHILDREN'S BOOKS		Max sails off to meet monsters in this Maurice Sendak book	Where the Wild Things Are	2025-01-06
+1	400	CHILDREN'S BOOKS		Meg Murry goes looking for her father in this Madeleine L'Engle novel	A Wrinkle in Time	2025-01-01
+1	400	CHILDREN'S BOOKS		Milo drives a toy car through this title structure in a Norton Juster book	the Phantom Tollbooth	2025-01-02
+1	600	CHILDREN'S BOOKS		Sixteen heirs play a millionaire's game in this Ellen Raskin mystery	The Westing Game	2025-01-03
+1	600	CHILDREN'S BOOKS		Arthur Ransome's Walker children sail a boat called this, also the first word of the book's title	Swallow	2025-01-04
+1	200	WEATHER WORDS		Sun & rain together can make this colorful arc	a rainbow	2025-01-01
+1	200	WEATHER WORDS		This flash arrives before the thunder	lightning	2025-01-02
+1	200	WEATHER WORDS		These balls of ice can dent a car	hail	2025-01-03
+1	200	WEATHER WORDS		This cloud at ground level makes it hard to see the road	fog	2025-01-04
+1	200	WEATHER WORDS		It's a severe snowstorm with strong winds	a blizzard	2025-01-05
+1	200	WEATHER WORDS		The calm center of a hurricane shares its name with this body part	the eye	2025-01-06
+1	400	WEATHER WORDS		This instrument measures air pressure	a barometer	2025-01-01
+1	400	WEATHER WORDS		This towering type of cloud brings thunderstorms	cumulonimbus	2025-01-02
+1	600	WEATHER WORDS		It's the pleasant smell of rain on dry ground	petrichor	2025-01-03
+1	600	WEATHER WORDS		This Arabic word names an intense dust storm	a haboob	2025-01-04
+3	0	CONTINENTS		It's the only continent that lies in all 4 hemispheres: north, south, east & west	Africa	2025-01-01
+3	0	ELEMENTS		This element's symbol comes from words meaning "water" & "silver"	mercury	2025-01-01
+3	0	U.S. LANDMARKS		Gustave Eiffel designed the iron framework inside this landmark, dedicated in 1886	the Statue of Liberty	2025-01-01
+3	0	CLASSIC NOVELS		The subtitle of this 1818 novel is "The Modern Prometheus"	Frankenstein	2025-01-01
+3	0	LINES ON THE MAP		In 1995 Kiribati shifted this line so the whole country could share the same day	the International Date Line	2025-01-01
+3	0	20th CENTURY ART		This huge 1937 painting is named for a Basque town that was bombed that year	Guernica	2025-01-01

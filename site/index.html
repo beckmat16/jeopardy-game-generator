@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Jeopardy Generator</title>
+    <meta
+      name="description"
+      content="Makes and plays Jeopardy-style games for family game night, and never repeats a clue."
+    />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='4' fill='%230a1fc4'/><text x='16' y='24' font-size='22' font-weight='bold' text-anchor='middle' fill='%23f2b84b' font-family='sans-serif'>$</text></svg>"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Anton&family=Libre+Baskerville:wght@700&family=Libre+Franklin:wght@400;600;700&display=swap"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <a href="#home">Jeopardy Generator</a>
+      <button data-do="full-screen">Full screen</button>
+    </header>
+
+    <main id="home">
+      <h1>Make a new game</h1>
+      <p id="sample" hidden>This copy runs on a small set of sample clues, enough for about two games.</p>
+      <p>Leave a column random, or tap it to choose a category. <span id="count"></span></p>
+      <div class="scroll"><div class="grid" id="slots"></div></div>
+      <div id="second">
+        <h2>Double Jeopardy</h2>
+        <div class="scroll"><div class="grid" id="slots2" style="--n: 3"></div></div>
+      </div>
+      <div class="row">
+        <label for="title">Game name<input id="title" maxlength="60" placeholder="Christmas at home" /></label>
+        <label for="era">Clues from<select id="era"></select></label>
+        <label for="rounds"
+          >Rounds
+          <select id="rounds">
+            <option value="full">Jeopardy, Double and Final</option>
+            <option value="one">Jeopardy only</option>
+          </select>
+        </label>
+        <button class="go" id="make" data-do="make-game" disabled>Loading saved games…</button>
+      </div>
+      <div class="msg" id="msg" role="alert"></div>
+      <h2>Your games</h2>
+      <ul class="list" id="games"></ul>
+      <button class="bare" id="hidden" data-do="toggle-hidden" hidden></button>
+    </main>
+    <main id="game" hidden></main>
+    <main id="key" hidden></main>
+
+    <dialog id="clue" aria-labelledby="question">
+      <div class="top"><span id="where"></span><button id="close-clue" data-do="close-clue">Back to board</button></div>
+      <div class="mid">
+        <p id="note"></p>
+        <p id="question"></p>
+        <p id="answer" aria-live="polite"></p>
+        <p id="cluemsg" role="alert"></p>
+      </div>
+      <div class="bottom" id="controls"></div>
+    </dialog>
+
+    <dialog id="picker" aria-label="Choose a category">
+      <div>
+        <input
+          id="find"
+          type="search"
+          placeholder="Search categories, such as animals"
+          aria-label="Search categories"
+        />
+        <button data-do="random-category">Make this column random</button>
+      </div>
+      <div id="found"></div>
+    </dialog>
+
+    <dialog id="explain" aria-label="Host answer key">
+      <h2>Host answer key</h2>
+      <p>The key follows along and shows the answer to each clue you open here.</p>
+      <p id="key-shared">
+        On your phone, sign in to claude.ai with the same account, open this page and press Answer key beside the game.
+      </p>
+      <p>
+        Hosting from this computer? <a id="keylink" target="_blank" rel="noopener">Open the key in a new window</a> and
+        keep it on a screen the players can't see.
+      </p>
+      <button data-do="close-explain">Close</button>
+    </dialog>
+
+    <script type="module" src="app.js"></script>
+  </body>
+</html>

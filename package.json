@@ -1,0 +1,25 @@
+{
+  "name": "jeopardy-generator",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Makes and plays Jeopardy-style games for family game night, and never repeats a clue.",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node serve.mjs",
+    "sample": "python3 build_bank.py data/sample-clues.tsv site/sample --parts 1 --final-parts 1 --sample",
+    "test": "node --test tests/*.test.mjs && python3 -m unittest discover tests",
+    "format": "prettier --write ."
+  },
+  "prettier": {
+    "printWidth": 120,
+    "singleQuote": true,
+    "arrowParens": "avoid"
+  },
+  "devDependencies": {
+    "playwright": "^1.66.1",
+    "prettier": "^3.10.3"
+  }
+}

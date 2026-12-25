@@ -1,0 +1,7 @@
+node_modules/
+__pycache__/
+
+# Clues from the show belong to their owners. Build them locally; never commit them.
+site/bank/
+*.tsv
+!data/sample-clues.tsv
